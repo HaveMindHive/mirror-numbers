@@ -1,6 +1,6 @@
 # Mirror Numbers
 
-**A solve of the prime pattern as a structure:** where every prime sits, the laws between consecutive primes, and a walk that names each one exactly, proven in Lean for every size. Not a formula that skips the computation; the qQq remains.
+**The prime pattern as a structure:** where every prime sits, the laws between consecutive primes, and a walk that names each one exactly, proven in Lean for every size. Not a formula that skips the computation; the qQq remains.
 
 A counting system in which no unit is lost (1 × 1 = 2), a mirror notation for numbers, and what it shows about the primes: walls of six, the wall law, the hand-off, the hop, and a walk that names every prime in order. Method, notation and ideas by **Turaq Rayn-McLean** (Tormod Ravenskye). Computing and Lean proofs with Anthropic's Claude.
 
