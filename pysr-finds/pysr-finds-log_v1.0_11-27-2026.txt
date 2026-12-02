@@ -1,5 +1,5 @@
 PySR finds log, 11-27-2026 (mirror-numbers paper v5.3, claim audit rows)
-Folder: /Users/paymore/HaveMindHive/PRIMES_Fold_v1.0_11-20-2026/pysr-finds_v1.0_11-27-2026/
+Folder: ~/HaveMindHive/PRIMES_Fold_v1.0_11-20-2026/pysr-finds_v1.0_11-27-2026/
 Scripts: pysr-finds-data_v1.0_11-27-2026.py (exact data from his facing-code scripts), pysr-finds-run_v1.0_11-27-2026.py (PySR, one job at a time, 150 s cap),
          pysr-finds-check_v1.0_11-27-2026.py (exact integer / Fraction checks of the snapped forms). Raw PySR tables: pysr-out-*.txt.
 Lean: MirrorNumbersAll/PySRFinds.lean, checked with `lake env lean MirrorNumbersAll/PySRFinds.lean` (no errors; 8 deprecation warnings for if_pos / if_neg).

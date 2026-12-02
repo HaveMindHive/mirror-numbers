@@ -35,7 +35,7 @@ Every statement below is a theorem in Lean 4 with Mathlib, in `lean-mirror-numbe
 cd lean-mirror-numbers-all
 lake exe cache get      # Mathlib build cache
 lake build              # builds every module
-lake env lean AxiomCheckAll_v1.4_11-27-2026.lean   # prints the axioms of all 422 theorems
+lake env lean AxiomCheckAll_v1.4_11-27-2026.lean   # prints the axioms of the 422 main theorems
 ```
 
 The walkers: `facing-code/wall-walk-max_v1.0_11-27-2026.c` (`clang -O3 -o wall-walk-max wall-walk-max_v1.0_11-27-2026.c -lpthread`, then `./wall-walk-max walk 1e11 12`), the faster walls-of-30 walker `facing-code/wall-walk-thirty_v1.0_11-27-2026.c` (`./wall-walk-thirty 1e11 12`), and the Python walkers beside them.

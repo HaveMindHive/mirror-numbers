@@ -2,7 +2,7 @@
 import importlib.util, os, json, math
 from fractions import Fraction
 from sympy import primerange
-CODE = "/Users/paymore/HaveMindHive/PRIMES_Fold_v1.0_11-20-2026/unit-counting-paper_v1.0_11-24-2026/unit-counting-code_v5.3_11-27-2026/facing-code"
+CODE = os.path.expanduser("~/HaveMindHive/PRIMES_Fold_v1.0_11-20-2026/unit-counting-paper_v1.0_11-24-2026/unit-counting-code_v5.3_11-27-2026/facing-code")
 def load(name, f):
     sp = importlib.util.spec_from_file_location(name, os.path.join(CODE, f)); m = importlib.util.module_from_spec(sp); sp.loader.exec_module(m); return m
 lad = load("lad", "ladder-shorthand_v1.0_11-26-2026.py")
