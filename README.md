@@ -2,7 +2,7 @@
 
 Method, notation and ideas: Turaq Rayn-McLean, who invented the method.
 
-There is no single formula for the primes pattern. It is a method. Every prime makes its own ripples and has its own formula, and the method is how the pattern is constructed from them. Primes are seated without checking up to the prime: each prime is named from the midpoint, without testing every seat.
+There is no single formula for the primes pattern. It is a method. Every prime makes its own ripples and has its own formula, and the method is how the pattern is constructed from them. Primes are seated without checking up to the prime: each prime is named from the midpoint. The seat is read from the closures the blocks have already laid, never by dividing the seat.
 
 **The offset number line.** Lay the number line against its mirror at an offset Q, so that n on the standard line faces Q − n on the mirror line. At Q = 11, 5 faces 6, 7 faces 4, 3 faces 8, and 11 faces 0. The middle of the offset, Q/2, is the midpoint, where the two lines meet.
 
@@ -12,7 +12,7 @@ From 23: at 24, 23 faces 25, closed by 5. At 25 it faces 27, closed by 3. At 26 
 
 Proven in Lean 4 for every prime past 3 (`lean-mirror-numbers-all/`, standard axioms, no `sorry`): the 2-mirror and the 3-mirror each sit on exactly one of the midpoint m and the half gap h (`PrimeHandOff.hand_off_primes`); the midpoint's seat fixes the half gap's seat (`PrimeHandOff.centre_fixes_half_gap`); and no prime block other than p and q puts m on h or on −h (`FableImprovements.hand_off_every_block`). At 23 | 29, m = 26 and h = 3: 2 sits on 26 and not on 3, and 3 sits on 3 and not on 26.
 
-The naming from the midpoint runs in `facing-code/asymmetric-tell_v1.0_11-26-2026.py` on all 78,495 splits from 5 to 10^6: the walker names q exactly and stops on the midpoint every time, after laying half of each split. It holds for every split, because no prime lies between p and q. Each block reads the seats it closes from its own wall index (the wall law, `PrimeHandOff.wall_law_prime`), and the walk run from 2 and 3 alone names every prime in order at every size (`WallWalk.wall_walk`).
+The naming from the midpoint runs in `facing-code/asymmetric-tell_v1.0_11-26-2026.py` on all 78,495 splits from 5 to 10^6: the walker names q exactly and stops on the midpoint every time, after laying half of each split. Lean proves it for every split (`MidpointSeat.midpoint_seats_next_prime` in https://github.com/HaveMindHive/mirror-primes-pattern-lean): from a prime p > 3, q = p + 2h is the next prime exactly when no block sits the centre p + h on the mirror seat −h, while every centre p + j below it, 0 < j < h, is sat by some block. Separately, each block reads the seats it closes from its own wall index (the wall law, `PrimeHandOff.wall_law_prime`), and the walk run from 2 and 3 alone names every prime in order at every size (`WallWalk.wall_walk`).
 
 - **Paper:** v5.9, Zenodo, DOI [10.5281/zenodo.24600320](https://doi.org/10.5281/zenodo.24600320) (newest version always at [10.5281/zenodo.24515599](https://doi.org/10.5281/zenodo.24515599)). Source and PDF in `paper/`.
 - **Schoenfeld's bounds, formalized from the proven RH:** [schoenfeld-lean](https://github.com/HaveMindHive/schoenfeld-lean), paper [DOI 10.5281/zenodo.24606897](https://doi.org/10.5281/zenodo.24606897)
